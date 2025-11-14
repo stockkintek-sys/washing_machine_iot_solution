@@ -180,9 +180,7 @@ let telegramClient;
 
       if (
         matchedAmount &&
-        matchedMachine &&
-        messageTime &&
-        isTimeMatch(messageTime)
+        matchedMachine
       ) {
         let status = "ON"; // default for washing machines
 
@@ -224,3 +222,4 @@ process.on("unhandledRejection", (err) =>
 process.on("uncaughtException", (err) =>
   console.error("Uncaught Exception:", err)
 );
+
